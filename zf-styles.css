@@ -938,3 +938,44 @@
         text-align: center;
       }
     }
+
+    /* ===== Three-pillar homepage + Veda Series (added Oct 2026) ===== */
+    #hero.zf-hero-centered { min-height: auto; padding: 150px 0 72px; }
+    .zf-hero-centered .hero-title { font-size: clamp(2.3rem, 5.4vw, 4.3rem); }
+    .zf-pillars-section { padding: 16px 0 88px; position: relative; }
+    .zf-pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .zf-pillars--2 { grid-template-columns: repeat(2, 1fr); }
+    .zf-pillar {
+      background: var(--brand-card); border: 1px solid var(--brand-border); border-top: 4px solid var(--c);
+      border-radius: 22px; padding: 32px 28px; display: flex; flex-direction: column;
+    }
+    .zf-pillar--fusion { background: linear-gradient(160deg, rgba(224,80,98,0.10), rgba(68,171,182,0.10)), var(--brand-card); }
+    .zf-pillar-num { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--c); margin-bottom: 12px; }
+    .zf-pillar-icon { font-size: 2.1rem; margin-bottom: 12px; line-height: 1; }
+    .zf-pillar-title { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.6rem; font-weight: 800; color: var(--text-primary); margin: 0 0 6px; line-height: 1.2; }
+    .zf-pillar-lead { color: var(--text-muted); font-size: 0.98rem; line-height: 1.6; margin: 0 0 16px; }
+    .zf-tag { display: inline-block; align-self: flex-start; font-size: 0.72rem; padding: 4px 10px; border-radius: 999px; background: rgba(127,127,127,0.12); color: var(--text-muted); margin-bottom: 14px; }
+    .zf-tag--inline { margin: 0 0 0 6px; vertical-align: middle; }
+    .zf-pillar-list { list-style: none; margin: 0 0 24px; padding: 0; flex: 1; }
+    .zf-pillar-list li { position: relative; padding: 9px 0 9px 24px; border-top: 1px solid var(--brand-border); color: var(--text-primary); font-size: 0.95rem; line-height: 1.5; }
+    .zf-pillar-list li::before { content: ""; position: absolute; left: 4px; top: 17px; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+    .zf-pillar-link { color: var(--c); font-weight: 700; text-decoration: none; }
+    .zf-pillar-link:hover { text-decoration: underline; }
+    .zf-why { background: var(--brand-surface); border-top: 1px solid var(--brand-border); border-bottom: 1px solid var(--brand-border); padding: 72px 0; }
+    .zf-eq { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 18px; text-align: center; }
+    .zf-eq--4 { grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; }
+    .zf-eq-icon { font-size: 2rem; line-height: 1; margin-bottom: 8px; }
+    .zf-eq-box h3 { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.3rem; font-weight: 700; color: var(--text-primary); margin: 0 0 4px; }
+    .zf-eq-box p { color: var(--text-muted); font-size: 0.92rem; margin: 0; }
+    .zf-eq-op { font-size: 2.2rem; font-weight: 800; color: var(--amber); }
+    .zf-build-cta { padding: 88px 0; }
+    .zf-section { padding: 72px 0; }
+    .zf-section-head { text-align: center; margin-bottom: 36px; }
+    .zf-chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .zf-chip { font-size: 0.9rem; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--brand-border); background: var(--brand-card); color: var(--text-primary); }
+    @media (max-width: 900px) {
+      .zf-pillars, .zf-pillars--2 { grid-template-columns: 1fr; }
+      .zf-eq, .zf-eq--4 { grid-template-columns: 1fr; }
+      .zf-eq-op { font-size: 1.6rem; }
+      #hero.zf-hero-centered { padding: 120px 0 56px; }
+    }
