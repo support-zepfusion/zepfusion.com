@@ -1020,3 +1020,13 @@ p, figure, blockquote, dd, dl, hr, pre { margin: 0; }
       .zf-checklist-group input[type="checkbox"] { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       a { color: #000 !important; }
     }
+
+
+/* Prevent page-level horizontal scrolling on mobile and tablet.
+   Clip preserves sticky headers, fixed navigation and the chat widget. */
+@media screen and (max-width: 1023.98px) {
+    html, body {
+        overflow-x: hidden;
+        overflow-x: clip;
+    }
+}
