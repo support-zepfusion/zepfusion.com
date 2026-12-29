@@ -1030,3 +1030,28 @@ p, figure, blockquote, dd, dl, hr, pre { margin: 0; }
         overflow-x: clip;
     }
 }
+
+
+/* Keep subpage content within smaller screens instead of clipping it. */
+@media screen and (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+}
+@media screen and (max-width: 1023.98px) {
+    #cs-hero, #ea-hero {
+        position: relative;
+        overflow-x: hidden;
+        overflow-x: clip;
+    }
+    .zf-readiness-closing .zf-erp-cta-row {
+        flex-shrink: 1;
+        min-width: 0;
+        max-width: 100%;
+    }
+    .zf-readiness-closing .zf-erp-cta-row > a {
+        flex-shrink: 1;
+        max-width: 100%;
+        white-space: normal;
+    }
+}
