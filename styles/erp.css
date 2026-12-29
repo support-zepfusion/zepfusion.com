@@ -1,0 +1,57 @@
+/* Zepfusion ERP pages (erp.html, erp-readiness.html). Uses the site palette from zf-styles.css. */
+
+.zf-erp-status { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; line-height: 1.5; border: 1px solid transparent; white-space: nowrap; }
+.zf-erp-status--now { color: var(--teal); background: rgba(68,171,182,.12); border-color: rgba(68,171,182,.4); }
+.zf-erp-status--pilot { color: var(--amber); background: rgba(253,196,70,.1); border-color: rgba(253,196,70,.4); }
+.zf-erp-status--roadmap { color: var(--text-muted); background: rgba(127,127,127,.08); border-color: var(--brand-border); }
+[data-theme="light"] .zf-erp-status--pilot { color: #8a6400; }
+
+.zf-erp-legend { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin: 0 0 24px; color: var(--text-muted); font-size: .85rem; }
+.zf-erp-legend span.zf-erp-legend-item { display: inline-flex; gap: 8px; align-items: center; }
+
+.zf-readiness-card .zf-erp-status { margin-bottom: 4px; }
+.zf-readiness-card ul.zf-erp-list { list-style: disc; padding-left: 18px; margin: 10px 0 0; }
+.zf-readiness-card ul.zf-erp-list li { color: var(--text-muted); line-height: 1.7; margin: 6px 0; font-size: .95rem; }
+.zf-readiness-card h3 a { color: inherit; text-decoration: none; }
+.zf-readiness-card h3 a:hover { color: var(--teal); }
+
+.zf-erp-wa { display: inline-flex; align-items: center; gap: 8px; }
+.zf-erp-wa svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+.zf-erp-table-wrap { overflow-x: auto; border: 1px solid var(--brand-border); border-radius: 16px; background: var(--brand-card); margin-top: 8px; }
+.zf-erp-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: .93rem; }
+.zf-erp-table th, .zf-erp-table td { text-align: left; vertical-align: top; padding: 14px 16px; border-bottom: 1px solid var(--brand-border); color: var(--text-muted); line-height: 1.6; }
+.zf-erp-table thead th { color: var(--text-primary); font-weight: 700; }
+.zf-erp-table tbody th { color: var(--text-primary); font-weight: 600; }
+.zf-erp-table tbody tr:last-child th, .zf-erp-table tbody tr:last-child td { border-bottom: none; }
+
+.zf-erp-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; list-style: none; padding: 0; margin: 0; counter-reset: erpstep; }
+.zf-erp-steps li { padding: 26px; border: 1px solid var(--brand-border); background: var(--brand-card); border-radius: 20px; min-width: 0; position: relative; }
+.zf-erp-steps h3 { font-size: 1.3rem; margin: 12px 0; line-height: 1.25; }
+.zf-erp-steps p { color: var(--text-muted); line-height: 1.7; }
+
+.zf-erp-callout { margin-top: 28px; padding: 24px 28px; border-left: 3px solid var(--amber); background: var(--brand-card); border-radius: 0 16px 16px 0; }
+.zf-erp-callout h3 { font-size: 1.15rem; margin: 0 0 8px; }
+.zf-erp-callout p { color: var(--text-muted); line-height: 1.75; margin: 0; }
+
+.zf-erp-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.zf-erp-jump a { font-size: .82rem; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--brand-border); color: var(--text-muted); text-decoration: none; }
+.zf-erp-jump a:hover { color: var(--text-primary); border-color: var(--teal); }
+
+.zf-erp-cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.zf-readiness-closing .zf-erp-cta-row { flex-shrink: 0; }
+
+/* Checklist embedded in the readiness page */
+.zf-erp-checklist .zf-checklist-progress { font-size: .95rem; }
+
+.zf-erp-score { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 8px; }
+
+@media (max-width: 960px) { .zf-erp-steps, .zf-erp-score { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .zf-erp-steps, .zf-erp-score { grid-template-columns: 1fr; } .zf-erp-callout { padding: 20px; } }
+
+@media print {
+  .zf-erp-status { border-color: #666 !important; color: #000 !important; background: #fff !important; }
+  .zf-erp-callout, .zf-erp-steps li { background: #fff !important; border-color: #999 !important; break-inside: avoid; }
+  .zf-erp-callout p, .zf-erp-steps p, .zf-erp-steps h3, .zf-erp-legend { color: #000 !important; }
+  .zf-erp-wa { display: none !important; }
+}

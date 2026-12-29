@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="ve-t ve-d">
+  <title id="ve-t">On-site edge AI processing</title>
+  <desc id="ve-d">Illustration: existing CCTV cameras feeding an on-site edge AI device that sends alerts to a control room and a mobile app.</desc>
+  <defs>
+    <linearGradient id="ve-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141920"/>
+      <stop offset="1" stop-color="#22202c"/>
+    </linearGradient>
+    <radialGradient id="ve-glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#44ABB6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#44ABB6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ve-glow2" cx="0.1" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#E05062" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#E05062" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#ve-bg)"/>
+  <rect width="1200" height="900" fill="url(#ve-glow)"/>
+  <rect width="1200" height="900" fill="url(#ve-glow2)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2">
+    <circle cx="1120" cy="820" r="120"/>
+    <circle cx="1120" cy="820" r="210"/>
+  </g>
+  <text x="80" y="110" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#44ABB6">ON-SITE PROCESSING</text>
+  <g transform="translate(110 250)"><rect x="0" y="0" width="64" height="42" rx="8" fill="#232b3a" stroke="#44ABB6" stroke-width="3"/><circle cx="32" cy="21" r="12" fill="none" stroke="#44ABB6" stroke-width="3"/><rect x="22" y="42" width="20" height="14" fill="#44ABB6" fill-opacity="0.7"/><path d="M64 10 l70 -30 v82 l-70 -30 z" fill="#44ABB6" fill-opacity="0.12"/></g>
+  <g transform="translate(110 520)"><rect x="0" y="0" width="64" height="42" rx="8" fill="#232b3a" stroke="#44ABB6" stroke-width="3"/><circle cx="32" cy="21" r="12" fill="none" stroke="#44ABB6" stroke-width="3"/><rect x="22" y="42" width="20" height="14" fill="#44ABB6" fill-opacity="0.7"/><path d="M64 10 l70 -30 v82 l-70 -30 z" fill="#44ABB6" fill-opacity="0.12"/></g>
+  <path d="M260 280 C 360 280, 360 440, 450 440" fill="none" stroke="#44ABB6" stroke-width="4" stroke-dasharray="10 12"/>
+  <path d="M260 550 C 360 550, 360 460, 450 450" fill="none" stroke="#44ABB6" stroke-width="4" stroke-dasharray="10 12"/>
+  <text x="150" y="420" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="500" fill="#F0F2F7" fill-opacity="0.75" text-anchor="start">Existing CCTV</text>
+  <text x="150" y="690" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="500" fill="#F0F2F7" fill-opacity="0.75" text-anchor="start">Existing CCTV</text>
+  <rect x="450" y="300" width="300" height="300" rx="28" fill="#232b3a" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+  <rect x="520" y="370" width="160" height="160" rx="20" fill="#1a212e" stroke="#44ABB6" stroke-width="4"/>
+  <line x1="545" y1="350" x2="545" y2="370" stroke="#44ABB6" stroke-width="4"/><line x1="545" y1="530" x2="545" y2="550" stroke="#44ABB6" stroke-width="4"/>
+  <line x1="500" y1="395" x2="520" y2="395" stroke="#44ABB6" stroke-width="4"/><line x1="680" y1="395" x2="700" y2="395" stroke="#44ABB6" stroke-width="4"/>
+  <line x1="581" y1="350" x2="581" y2="370" stroke="#44ABB6" stroke-width="4"/><line x1="581" y1="530" x2="581" y2="550" stroke="#44ABB6" stroke-width="4"/>
+  <line x1="500" y1="431" x2="520" y2="431" stroke="#44ABB6" stroke-width="4"/><line x1="680" y1="431" x2="700" y2="431" stroke="#44ABB6" stroke-width="4"/>
+  <line x1="617" y1="350" x2="617" y2="370" stroke="#44ABB6" stroke-width="4"/><line x1="617" y1="530" x2="617" y2="550" stroke="#44ABB6" stroke-width="4"/>
+  <line x1="500" y1="467" x2="520" y2="467" stroke="#44ABB6" stroke-width="4"/><line x1="680" y1="467" x2="700" y2="467" stroke="#44ABB6" stroke-width="4"/>
+  <line x1="653" y1="350" x2="653" y2="370" stroke="#44ABB6" stroke-width="4"/><line x1="653" y1="530" x2="653" y2="550" stroke="#44ABB6" stroke-width="4"/>
+  <line x1="500" y1="503" x2="520" y2="503" stroke="#44ABB6" stroke-width="4"/><line x1="680" y1="503" x2="700" y2="503" stroke="#44ABB6" stroke-width="4"/>
+  <text x="600" y="462" font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#F0F2F7" fill-opacity="1" text-anchor="middle">Edge AI</text>
+  <text x="600" y="575" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="500" fill="#F0F2F7" fill-opacity="0.7" text-anchor="middle">On-site device</text>
+  <path d="M750 450 h120" stroke="#44ABB6" stroke-width="4"/>
+  <rect x="880" y="220" width="250" height="200" rx="22" fill="#232b3a" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+  <text x="905" y="270" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#F0F2F7" fill-opacity="1" text-anchor="start">Control room</text>
+  <rect x="905" y="300" width="190" height="12" rx="6.0" fill="#F0F2F7" fill-opacity="0.45"/>
+  <rect x="905" y="330" width="150" height="12" rx="6.0" fill="#F0F2F7" fill-opacity="0.3"/>
+  <rect x="905" y="360" width="120" height="34" rx="17" fill="#E05062" fill-opacity="0.85"/>
+  <text x="965" y="384" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#F0F2F7" fill-opacity="1" text-anchor="middle">Alert</text>
+  <rect x="880" y="480" width="250" height="230" rx="22" fill="#232b3a" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+  <rect x="955" y="505" width="100" height="180" rx="18" fill="#1a212e" stroke="#F0F2F7" stroke-opacity="0.4" stroke-width="3"/>
+  <rect x="972" y="540" width="66" height="10" rx="5.0" fill="#F0F2F7" fill-opacity="0.5"/>
+  <rect x="972" y="566" width="66" height="40" rx="8" fill="#FDC446" fill-opacity="0.8"/>
+  <text x="1005" y="760" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="500" fill="#F0F2F7" fill-opacity="0.7" text-anchor="middle">Mobile alerts</text>
+  <rect x="470" y="660" width="260" height="40" rx="20.0" fill="#44ABB6"/>
+  <text x="600.0" y="687.92" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#141920" fill-opacity="1" text-anchor="middle">Video stays on site</text>
+  <circle cx="1110" cy="80" r="16" fill="#E05062"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d">
+  <title id="t">AI agent autonomy levels</title>
+  <desc id="d">Abstract cover: five rising steps labelled A0 to A4 on a dark background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141920"/>
+      <stop offset="1" stop-color="#1f2a3a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#44ABB6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#44ABB6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="step" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#44ABB6"/>
+      <stop offset="1" stop-color="#2f7f89"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2">
+    <circle cx="1330" cy="190" r="120"/>
+    <circle cx="1330" cy="190" r="200"/>
+    <circle cx="1330" cy="190" r="280"/>
+  </g>
+  <circle cx="1330" cy="70" r="22" fill="#E05062"/>
+  <g font-family="'DM Sans', 'Segoe UI', Arial, sans-serif">
+    <text x="110" y="150" fill="#44ABB6" font-size="30" font-weight="700" letter-spacing="6">ZEPFUSION INSIGHTS  ·  AGENTIC AI</text>
+  </g>
+  <g font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-weight="600" fill="#F0F2F7">
+    <text x="110" y="290" font-size="92">AI agent</text>
+    <text x="110" y="395" font-size="92">autonomy levels</text>
+  </g>
+  <text x="110" y="462" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="36" fill="#F0F2F7" fill-opacity="0.62">How much should an agent be allowed to do?</text>
+  <g transform="translate(0 26)">
+    <rect x="110" y="690" width="150" height="110" rx="14" fill="url(#step)" fill-opacity="0.35"/>
+    <rect x="280" y="640" width="150" height="160" rx="14" fill="url(#step)" fill-opacity="0.5"/>
+    <rect x="450" y="590" width="150" height="210" rx="14" fill="url(#step)" fill-opacity="0.68"/>
+    <rect x="620" y="540" width="150" height="260" rx="14" fill="url(#step)" fill-opacity="0.84"/>
+    <rect x="790" y="490" width="150" height="310" rx="14" fill="url(#step)"/>
+    <g font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="40" fill="#F0F2F7" text-anchor="middle">
+      <text x="185" y="760">A0</text>
+      <text x="355" y="730">A1</text>
+      <text x="525" y="700">A2</text>
+      <text x="695" y="660">A3</text>
+      <text x="865" y="620">A4</text>
+    </g>
+  </g>
+  <path transform="translate(0 26)" d="M185 660 L355 610 L525 560 L695 510 L865 460" fill="none" stroke="#E05062" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#E05062" transform="translate(0 26)">
+    <circle cx="185" cy="660" r="11"/><circle cx="355" cy="610" r="11"/><circle cx="525" cy="560" r="11"/><circle cx="695" cy="510" r="11"/><circle cx="865" cy="460" r="11"/>
+  </g>
+  <g fill="none" stroke="#44ABB6" stroke-opacity="0.5" stroke-width="3">
+    <rect x="1110" y="560" width="330" height="200" rx="24"/>
+    <path d="M1150 620 H1400 M1150 660 H1340 M1150 700 H1370" stroke-linecap="round"/>
+  </g>
+  <circle cx="1440" cy="560" r="30" fill="#1a212e" stroke="#E05062" stroke-width="4"/>
+  <path d="M1427 560 l9 9 l18 -20" fill="none" stroke="#E05062" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

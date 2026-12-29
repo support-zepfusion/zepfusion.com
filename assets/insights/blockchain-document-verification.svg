@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d">
+  <title id="t">Blockchain document verification</title>
+  <desc id="d">Abstract cover: a document hash recorded on a chain of blocks, with the file kept off-chain.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141920"/>
+      <stop offset="1" stop-color="#1f2a3a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#44ABB6" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#44ABB6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="step" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#44ABB6"/>
+      <stop offset="1" stop-color="#2f7f89"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2">
+    <circle cx="1330" cy="190" r="120"/>
+    <circle cx="1330" cy="190" r="200"/>
+    <circle cx="1330" cy="190" r="280"/>
+  </g>
+  <circle cx="1330" cy="70" r="22" fill="#E05062"/>
+  <text x="110" y="150" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" fill="#44ABB6" font-size="30" font-weight="700" letter-spacing="6">ZEPFUSION INSIGHTS  ·  DOCUMENT MANAGEMENT</text>
+  <g font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-weight="600" fill="#F0F2F7">
+  <text x="110" y="290" font-size="84">Blockchain</text>
+  <text x="110" y="390" font-size="84">document</text>
+  <text x="110" y="490" font-size="84">verification</text>
+  </g>
+  <text x="110" y="640" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="34" fill="#F0F2F7" fill-opacity="0.62">Hash on-chain · file off-chain · still deletable</text>
+  <text x="110" y="760" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="28" fill="#F0F2F7" fill-opacity="0.7">By Santosh Padhi · 29 December 2026</text>
+  <g transform="translate(1060 200) scale(0.88)">
+    <rect x="20" y="40" width="170" height="210" rx="16" fill="#232b3a" stroke="#44ABB6" stroke-opacity="0.7" stroke-width="3"/><rect x="44" y="64" width="90" height="12" rx="6" fill="#44ABB6" fill-opacity="0.9"/><rect x="44" y="90" width="122" height="10" rx="5" fill="#F0F2F7" fill-opacity="0.45"/><rect x="44" y="120" width="122" height="10" rx="5" fill="#F0F2F7" fill-opacity="0.45"/><rect x="44" y="150" width="122" height="10" rx="5" fill="#F0F2F7" fill-opacity="0.45"/><rect x="44" y="180" width="102" height="10" rx="5" fill="#F0F2F7" fill-opacity="0.45"/>
+    <text x="105" y="290" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="24" fill="#F0F2F7" fill-opacity="0.75" text-anchor="middle">File off-chain</text>
+    <path d="M190 150 H250" stroke="#44ABB6" stroke-width="4"/>
+    <rect x="250" y="100" width="290" height="100" rx="20" fill="#232b3a" stroke="#E05062" stroke-opacity="0.8" stroke-width="3"/>
+    <text x="395" y="142" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" fill="#F0F2F7" fill-opacity="0.7" text-anchor="middle">SHA-256 hash</text>
+    <text x="395" y="176" font-family="monospace" font-size="22" fill="#E05062" text-anchor="middle">9f2a…c41e</text>
+    <rect x="10" y="400" width="110" height="110" rx="18" fill="url(#step)" fill-opacity="0.45"/>
+    <rect x="35" y="445" width="60" height="10" rx="5" fill="#F0F2F7" fill-opacity="0.7"/>
+    <path d="M120 455 H150" stroke="#E05062" stroke-width="6"/>
+    <rect x="150" y="400" width="110" height="110" rx="18" fill="url(#step)" fill-opacity="0.63"/>
+    <rect x="175" y="445" width="60" height="10" rx="5" fill="#F0F2F7" fill-opacity="0.7"/>
+    <path d="M260 455 H290" stroke="#E05062" stroke-width="6"/>
+    <rect x="290" y="400" width="110" height="110" rx="18" fill="url(#step)" fill-opacity="0.81"/>
+    <rect x="315" y="445" width="60" height="10" rx="5" fill="#F0F2F7" fill-opacity="0.7"/>
+    <path d="M400 455 H430" stroke="#E05062" stroke-width="6"/>
+    <rect x="430" y="400" width="110" height="110" rx="18" fill="url(#step)" fill-opacity="0.99"/>
+    <rect x="455" y="445" width="60" height="10" rx="5" fill="#F0F2F7" fill-opacity="0.7"/>
+    <path d="M395 200 V330 H345 V400" fill="none" stroke="#E05062" stroke-opacity="0.8" stroke-width="4"/>
+    <text x="280" y="565" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="24" fill="#F0F2F7" fill-opacity="0.75" text-anchor="middle">Hash recorded on-chain</text>
+  </g>
+</svg>

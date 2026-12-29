@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="dm-t dm-d">
+  <title id="dm-t">Zepfusion Document Management</title>
+  <desc id="dm-d">Illustration: stacked document versions beside a review-and-approve workflow.</desc>
+  <defs>
+    <linearGradient id="dm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141920"/>
+      <stop offset="1" stop-color="#22202c"/>
+    </linearGradient>
+    <radialGradient id="dm-glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#44ABB6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#44ABB6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dm-glow2" cx="0.1" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#E05062" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#E05062" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#dm-bg)"/>
+  <rect width="1200" height="900" fill="url(#dm-glow)"/>
+  <rect width="1200" height="900" fill="url(#dm-glow2)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2">
+    <circle cx="1120" cy="820" r="120"/>
+    <circle cx="1120" cy="820" r="210"/>
+  </g>
+  <text x="80" y="110" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#44ABB6">ZEPFUSION  ·  DOCUMENT MANAGEMENT</text>
+  <path d="M120 264 q0 -14 14 -14 h252 l34 34 v352 q0 14 -14 14 h-272 q-14 0 -14 -14 z" fill="#1a212e" stroke="#F0F2F7" stroke-opacity="0.18" stroke-width="3"/>
+  <path d="M386 250 v26 q0 8 8 8 h26" fill="none" stroke="#F0F2F7" stroke-opacity="0.18" stroke-width="3"/>
+  <g transform="translate(30 -30)">  <path d="M120 264 q0 -14 14 -14 h252 l34 34 v352 q0 14 -14 14 h-272 q-14 0 -14 -14 z" fill="#1a212e" stroke="#F0F2F7" stroke-opacity="0.3" stroke-width="3"/>
+  <path d="M386 250 v26 q0 8 8 8 h26" fill="none" stroke="#F0F2F7" stroke-opacity="0.3" stroke-width="3"/></g>
+  <g transform="translate(60 -60)">  <path d="M120 264 q0 -14 14 -14 h252 l34 34 v352 q0 14 -14 14 h-272 q-14 0 -14 -14 z" fill="#232b3a" stroke="#44ABB6" stroke-opacity="0.8" stroke-width="3"/>
+  <path d="M386 250 v26 q0 8 8 8 h26" fill="none" stroke="#44ABB6" stroke-opacity="0.8" stroke-width="3"/></g>
+  <g transform="translate(60 -60)">  <rect x="160" y="330" width="200" height="14" rx="7.0" fill="#F0F2F7" fill-opacity="0.5"/></g>
+  <g transform="translate(60 -60)">  <rect x="160" y="382" width="240" height="14" rx="7.0" fill="#F0F2F7" fill-opacity="0.5"/></g>
+  <g transform="translate(60 -60)">  <rect x="160" y="434" width="170" height="14" rx="7.0" fill="#F0F2F7" fill-opacity="0.5"/></g>
+  <g transform="translate(60 -60)">  <rect x="160" y="486" width="220" height="14" rx="7.0" fill="#F0F2F7" fill-opacity="0.28"/></g>
+  <g transform="translate(60 -60)">  <rect x="160" y="538" width="150" height="14" rx="7.0" fill="#F0F2F7" fill-opacity="0.28"/></g>
+  <rect x="300" y="560" width="150" height="40" rx="20.0" fill="#44ABB6"/>
+  <text x="375.0" y="587.92" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#141920" fill-opacity="1" text-anchor="middle">v3 · current</text>
+  <rect x="120" y="700" width="70" height="40" rx="20.0" fill="#1a212e"/>
+  <text x="155.0" y="727.92" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#F0F2F7" fill-opacity="1" text-anchor="middle">v1</text>
+  <rect x="205" y="700" width="70" height="40" rx="20.0" fill="#1a212e"/>
+  <text x="240.0" y="727.92" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#F0F2F7" fill-opacity="1" text-anchor="middle">v2</text>
+  <rect x="600" y="190" width="500" height="580" rx="28" fill="#232b3a" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+  <text x="650" y="260" font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="600" fill="#F0F2F7" fill-opacity="1" text-anchor="start">Review and approve</text>
+  <line x1="680" y1="352" x2="680" y2="414" stroke="#44ABB6" stroke-opacity="0.8" stroke-width="4"/>
+  <g transform="translate(680 330) scale(1.0)"><circle r="20" fill="#44ABB6"/><path d="M-9 0 l6 6 l12 -13" fill="none" stroke="#141920" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="725" y="340" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="500" fill="#F0F2F7" fill-opacity="0.9" text-anchor="start">Uploaded</text>
+  <line x1="680" y1="457" x2="680" y2="519" stroke="#44ABB6" stroke-opacity="0.8" stroke-width="4"/>
+  <g transform="translate(680 435) scale(1.0)"><circle r="20" fill="#44ABB6"/><path d="M-9 0 l6 6 l12 -13" fill="none" stroke="#141920" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="725" y="445" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="500" fill="#F0F2F7" fill-opacity="0.9" text-anchor="start">In review</text>
+  <line x1="680" y1="562" x2="680" y2="624" stroke="#44ABB6" stroke-opacity="0.3" stroke-width="4"/>
+  <g transform="translate(680 540) scale(1.0)"><circle r="20" fill="#44ABB6"/><path d="M-9 0 l6 6 l12 -13" fill="none" stroke="#141920" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="725" y="550" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="500" fill="#F0F2F7" fill-opacity="0.9" text-anchor="start">Approved</text>
+  <circle cx="680" cy="645" r="20" fill="none" stroke="#FDC446" stroke-width="4"/>
+  <text x="725" y="655" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="500" fill="#F0F2F7" fill-opacity="0.65" text-anchor="start">Filed</text>
+  <rect x="880" y="640" width="180" height="40" rx="20.0" fill="#FDC446"/>
+  <text x="970.0" y="667.92" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#141920" fill-opacity="1" text-anchor="middle">Task list</text>
+  <circle cx="1110" cy="80" r="16" fill="#E05062"/>
+</svg>

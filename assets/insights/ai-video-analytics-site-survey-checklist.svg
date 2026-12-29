@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d">
+  <title id="t">Site survey checklist</title>
+  <desc id="d">Abstract cover: a camera view with a detection zone above a checklist.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141920"/>
+      <stop offset="1" stop-color="#1f2a3a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#E05062" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#E05062" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="step" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#44ABB6"/>
+      <stop offset="1" stop-color="#2f7f89"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2">
+    <circle cx="1330" cy="190" r="120"/>
+    <circle cx="1330" cy="190" r="200"/>
+    <circle cx="1330" cy="190" r="280"/>
+  </g>
+  <circle cx="1330" cy="70" r="22" fill="#E05062"/>
+  <text x="110" y="150" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" fill="#44ABB6" font-size="30" font-weight="700" letter-spacing="6">ZEPFUSION INSIGHTS  ·  GUIDES &amp; CHECKLISTS</text>
+  <g font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-weight="600" fill="#F0F2F7">
+  <text x="110" y="290" font-size="84">AI video analytics</text>
+  <text x="110" y="390" font-size="84">site survey</text>
+  <text x="110" y="490" font-size="84">checklist</text>
+  </g>
+  <text x="110" y="640" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="34" fill="#F0F2F7" fill-opacity="0.62">Placement · lighting · network · zones · alert owners</text>
+  <text x="110" y="760" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="28" fill="#F0F2F7" fill-opacity="0.7">By Santosh Padhi · 29 December 2026</text>
+  <g transform="translate(1050 190) scale(0.88)">
+    <rect x="0" y="0" width="560" height="300" rx="28" fill="#232b3a" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+    <path d="M0 220 L560 170" stroke="#F0F2F7" stroke-opacity="0.15" stroke-width="3"/>
+    <rect x="70" y="90" width="250" height="150" rx="8" fill="none" stroke="#E05062" stroke-width="4" stroke-dasharray="14 10"/>
+    <text x="84" y="80" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" fill="#E05062">Detection zone</text>
+    <circle cx="420" cy="120" r="26" fill="none" stroke="#44ABB6" stroke-width="4"/>
+    <path d="M420 146 V200 M400 180 L420 200 L440 180" stroke="#44ABB6" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <rect x="0" y="330" width="560" height="290" rx="28" fill="#232b3a" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+    <rect x="40" y="360" width="56" height="56" rx="14" fill="#44ABB6"/><path transform="translate(40 360) scale(1.0)" d="M15 29 l9 9 l18 -20" fill="none" stroke="#141920" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="124" y="380" width="360" height="16" rx="8" fill="#F0F2F7" fill-opacity="0.55"/>
+    <rect x="40" y="450" width="56" height="56" rx="14" fill="#44ABB6"/><path transform="translate(40 450) scale(1.0)" d="M15 29 l9 9 l18 -20" fill="none" stroke="#141920" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="124" y="470" width="300" height="16" rx="8" fill="#F0F2F7" fill-opacity="0.55"/>
+    <rect x="40" y="540" width="56" height="56" rx="14" fill="none" stroke="#F0F2F7" stroke-opacity="0.35" stroke-width="3"/>
+    <rect x="124" y="560" width="330" height="16" rx="8" fill="#F0F2F7" fill-opacity="0.3"/>
+  </g>
+</svg>
