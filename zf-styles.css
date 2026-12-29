@@ -1,3 +1,16 @@
+/* Base reset (replaces Tailwind Play CDN preflight without JS runtime) */
+*, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: currentColor; }
+html { line-height: 1.5; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; line-height: inherit; }
+h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; margin: 0; }
+a { color: inherit; text-decoration: inherit; }
+button, input, optgroup, select, textarea { font-family: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-size: 100%; font-weight: inherit; line-height: inherit; color: inherit; margin: 0; padding: 0; }
+button, [type='button'], [type='reset'], [type='submit'] { -webkit-appearance: button; background-color: transparent; background-image: none; }
+ol, ul, menu { list-style: none; margin: 0; padding: 0; }
+img, svg, video, canvas, audio, iframe, embed, object { display: block; vertical-align: middle; }
+img, video { max-width: 100%; height: auto; }
+p, figure, blockquote, dd, dl, hr, pre { margin: 0; }
+
     :root {
       /* Dark theme: lifted from near-black for softer default (body / bands / cards stay stepped) */
       --brand-dark:    #141920;
@@ -65,88 +78,6 @@
       transition: background 0.3s;
     }
     #navbar.scrolled { background: rgba(20,25,32,0.96); }
-
-    .nav-pill {
-      font-size: 0.8rem; font-weight: 500;
-      color: var(--text-muted);
-      padding: 6px 14px; border-radius: 100px;
-      transition: color 0.2s, background 0.2s;
-    }
-    .nav-pill:hover { color: var(--text-primary); background: rgba(255,255,255,0.07); }
-
-    /* Index: Sectors dropdown (desktop) */
-    .nav-sectors-wrap {
-      position: relative;
-    }
-    button.nav-sectors-trigger {
-      border: none;
-      background: transparent;
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 0.8rem;
-      font-weight: 500;
-      line-height: 1.2;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .nav-sectors-caret {
-      flex-shrink: 0;
-      font-size: 1.05rem;
-      line-height: 1;
-      opacity: 0.88;
-      transform: translateY(2px);
-    }
-    .nav-sectors-panel {
-      position: absolute;
-      top: calc(100% + 10px);
-      left: 0;
-      min-width: 248px;
-      padding: 8px;
-      background: var(--brand-card);
-      border: 1px solid var(--brand-border);
-      border-radius: 16px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-      z-index: 200;
-      opacity: 0;
-      visibility: hidden;
-      transform: translateY(-6px);
-      transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
-      pointer-events: none;
-    }
-    .nav-sectors-wrap:hover .nav-sectors-panel,
-    .nav-sectors-wrap:focus-within .nav-sectors-panel,
-    .nav-sectors-wrap.is-open .nav-sectors-panel {
-      opacity: 1;
-      visibility: visible;
-      transform: translateY(0);
-      pointer-events: auto;
-    }
-    .nav-sectors-link {
-      display: block;
-      padding: 10px 12px;
-      border-radius: 10px;
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: var(--text-muted);
-      text-decoration: none;
-      transition: background 0.15s, color 0.15s;
-    }
-    .nav-sectors-link:hover {
-      color: var(--text-primary);
-      background: rgba(255, 255, 255, 0.07);
-    }
-    [data-theme="light"] .nav-sectors-link:hover {
-      background: rgba(0, 0, 0, 0.06);
-    }
-    .nav-sectors-link--overview {
-      font-size: 0.74rem;
-      opacity: 0.9;
-    }
-    .nav-sectors-link--agro { color: #4AC864 !important; }
-    .nav-sectors-link--health { color: var(--coral) !important; }
-    .nav-sectors-link--legal { color: var(--amber) !important; }
-    .nav-sectors-link--edu { color: var(--teal) !important; }
 
     .nav-cta {
       background: var(--coral); color: #fff;
@@ -1028,10 +959,7 @@
   #navbar .md\:hidden { display:flex !important; }
 }
 
-    /* Nav: Showcases dropdown (Veda Series, Rare Earth) — reuses .nav-sectors-* dropdown styles */
-    .nav-showcases-wrap .nav-sectors-panel { min-width: 180px; }
-    .nav-mobile-group-label { cursor: default; }
-    #mobile-menu.open { max-height: 640px; }
+#mobile-menu.open { max-height: 640px; }
 
     /* Insights: hub, articles and checklist */
     .zf-insight-shell { max-width: 860px; }

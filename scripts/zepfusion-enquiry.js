@@ -125,10 +125,49 @@
     }, 50);
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', ensureApiThenRender);
-  } else {
+  var recaptchaRequested = false;
+  function loadRecaptchaOnce() {
+    if (recaptchaRequested) return;
+    recaptchaRequested = true;
+    injectEnterpriseScript(
+      function () {
+        enterpriseLoadFailed = false;
+        renderWidget();
+      },
+      function () {
+        enterpriseLoadFailed = true;
+      }
+    );
     ensureApiThenRender();
+  }
+
+  function setupLazyRecaptcha() {
+    var hash = (window.location && window.location.hash) || '';
+    var search = (window.location && window.location.search) || '';
+    if (hash === '#contact' || search.indexOf('enquiry=') !== -1) {
+      loadRecaptchaOnce();
+      return;
+    }
+    form.addEventListener('focusin', loadRecaptchaOnce, { once: true });
+    form.addEventListener('pointerdown', loadRecaptchaOnce, { once: true });
+    var target = document.getElementById('contact') || document.getElementById('zf-recaptcha') || form;
+    if ('IntersectionObserver' in window && target) {
+      var io = new IntersectionObserver(function (entries) {
+        if (entries.some(function (en) { return en.isIntersecting; })) {
+          io.disconnect();
+          loadRecaptchaOnce();
+        }
+      }, { rootMargin: '400px 0px' });
+      io.observe(target);
+    } else {
+      loadRecaptchaOnce();
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupLazyRecaptcha);
+  } else {
+    setupLazyRecaptcha();
   }
 
   document.addEventListener('zf-theme-changed', function () {

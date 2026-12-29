@@ -111,9 +111,9 @@ MENU = [
     ]),
     ("agentic", "Agentic AI", [
         (None, [
-            ("index.html#agents", "Agentic AI at Zepfusion", "How we design and run AI agents", "bot"),
+            ("/#agents", "Agentic AI at Zepfusion", "How we design and run AI agents", "bot"),
             ("enterprise-automation.html", "Enterprise Automation", "Agents for business operations", "gear"),
-            ("index.html#approach", "Our Approach", "How we take agents from idea to production", "route"),
+            ("/#approach", "Our Approach", "How we take agents from idea to production", "route"),
         ]),
         ("Insights", [
             ("ai-agent-autonomy-levels.html", "AI Agent Autonomy Levels", "How much an agent should be allowed to do", "layers"),
@@ -153,9 +153,10 @@ MENU = [
     ]),
     ("company", "Company", [
         (None, [
-            ("index.html#about", "About Us", "Who we are and what we build", "info"),
-            ("index.html#approach", "Our Approach", "How we work with clients", "route"),
-            ("index.html#contact", "Contact", "Tell us about your project", "mail"),
+            ("/#about", "About Us", "Who we are and what we build", "info"),
+            ("about-santosh-padhi.html", "Founder &amp; CTO", "Santosh Padhi — author &amp; technical lead", "info"),
+            ("/#approach", "Our Approach", "How we work with clients", "route"),
+            ("/#contact", "Contact", "Tell us about your project", "mail"),
             ("veda-project.html", "The Veda Series", "Our Vedic learning showcase", "book"),
         ]),
         ("Policies", [
@@ -317,7 +318,7 @@ def build_nav(brand, page):
 
       <div class="zf-mm-actions zf-mm-desktop">
         {THEME_DESKTOP}
-        <a href="index.html#contact" class="nav-cta">Talk to us &rarr;</a>
+        <a href="/#contact" class="nav-cta">Talk to us &rarr;</a>
       </div>
 
       <div class="zf-mm-mobilebar nav-toolbar-right">
@@ -330,7 +331,7 @@ def build_nav(brand, page):
       {"".join(mob)}
     </div>
     <div class="zf-mm-drawer-foot">
-      <a href="index.html#contact" class="nav-cta mobile-link">Talk to us &rarr;</a>
+      <a href="/#contact" class="nav-cta mobile-link">Talk to us &rarr;</a>
       <a href="{WA}" class="zf-mm-wa mobile-link" target="_blank" rel="noopener noreferrer">{WA_ICON}<span>WhatsApp</span></a>
     </div>
   </div>
@@ -376,9 +377,10 @@ def build_footer(brand_col):
             ("rare-earth.html", "Rare Earth &amp; Magnets"),
         ]),
         footer_col("Company", [
-            ("index.html#about", "About Us"),
-            ("index.html#approach", "Our Approach"),
-            ("index.html#contact", "Contact"),
+            ("/#about", "About Us"),
+            ("about-santosh-padhi.html", "Founder &amp; CTO"),
+            ("/#approach", "Our Approach"),
+            ("/#contact", "Contact"),
             ("terms-and-conditions.html", "Terms &amp; Conditions"),
             ("privacy-policy.html", "Privacy Policy"),
             ("data-deletion-policy.html", "Data Deletion Policy"),
@@ -427,6 +429,7 @@ def process(path, check=False, brand_fallback=None):
     brand = bm.group(0) if bm else None
     if brand is None:
         raise SystemExit(f"{page}: brand link not found")
+    brand = brand.replace('href="index.html"', 'href="/"').replace('href="./index.html"', 'href="/"')
     s = s[:nav_m.start()] + build_nav(brand, page) + s[nav_m.end():]
 
     fm = FOOT_RE.search(s)
