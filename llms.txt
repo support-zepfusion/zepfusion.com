@@ -1,0 +1,44 @@
+# Zepfusion Noble Path Ventures Private Limited
+
+> Zepfusion builds enterprise AI agents, open-source ERP (built on ERPNext), document management, web content management, industrial computer vision (Zepfusion Vision), and verifiable blockchain/RWA infrastructure from Kolkata, West Bengal, India.
+
+- Website: https://zepfusion.com/
+- Founder, Director & CTO: Santosh Padhi (https://zepfusion.com/about-santosh-padhi.html)
+- Contact: support@zepfusion.com
+- Location: Kolkata, West Bengal, India
+- Incorporated: 4 April 2025
+
+## Products
+- [Zepfusion ERP (built on ERPNext)](https://zepfusion.com/erp.html): ERPNext implementation, customization, GST setup, and Tally migration in India.
+- [Document Management](https://zepfusion.com/document-management.html): Open-source enterprise document management with approval workflows, versioning, full-text search, and SSO.
+- [Web Content Management](https://zepfusion.com/web-content-management.html): Private editorial authoring separated from static public publishing, open-source AEM alternative.
+- [Zepfusion Vision](https://zepfusion.com/industrial-computer-vision.html): Offline on-site AI video analytics for mining and industry using existing CCTV.
+- [Hospital Visitor & Access](https://zepfusion.com/hospital-vision.html): QR visitor and inpatient pass prototype with occupancy tracking.
+- [Zepfusion Labs](https://zepfusion.com/labs.html): Focused AI pilots in plant safety, ANPR gates, conveyors, perimeter watch, and AI news briefings.
+
+## Readiness & Checklists
+- [AI Readiness Assessment](https://zepfusion.com/ai-readiness.html)
+- [AI Readiness Checklist (Free, Printable)](https://zepfusion.com/ai-readiness-checklist.html)
+- [ERP Readiness Assessment & Checklist](https://zepfusion.com/erp-readiness.html)
+- [AI Video Analytics Site Survey Checklist](https://zepfusion.com/ai-video-analytics-site-survey-checklist.html)
+
+## Solutions & Showcases
+- [Enterprise Automation](https://zepfusion.com/enterprise-automation.html)
+- [Legal & Law Firms](https://zepfusion.com/legal-law-firms.html)
+- [Agro-Commerce](https://zepfusion.com/agro-commerce.html)
+- [Healthcare & Diagnostics](https://zepfusion.com/healthcare-diagnostics.html)
+- [Real World Assets & Public Blockchain](https://zepfusion.com/real-world-assets.html)
+- [The Veda Series](https://zepfusion.com/veda-project.html)
+
+## Insights & Guides
+- [Insights Hub](https://zepfusion.com/insights.html)
+- [AI Agent Autonomy Levels](https://zepfusion.com/ai-agent-autonomy-levels.html)
+- [ERPNext Implementation Guide](https://zepfusion.com/erpnext-implementation-guide.html)
+- [Prepare Documents for AI](https://zepfusion.com/prepare-documents-for-ai.html)
+- [Document Approval Workflows](https://zepfusion.com/document-approval-workflows.html)
+- [Document Approvals: DMS vs Drive & SharePoint](https://zepfusion.com/document-approvals-drive-sharepoint.html)
+- [Headless CMS as an Open-Source AEM Alternative](https://zepfusion.com/headless-cms-aem-alternative.html)
+- [Intranet vs Web CMS](https://zepfusion.com/intranet-vs-web-cms.html)
+- [Offline AI Camera Pilot Guide](https://zepfusion.com/ai-camera-pilot-guide.html)
+- [AI News Briefing Pipeline](https://zepfusion.com/ai-news-briefing-pipeline.html)
+- [Blockchain Document Verification](https://zepfusion.com/blockchain-document-verification.html)
