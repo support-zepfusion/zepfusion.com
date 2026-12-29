@@ -6,7 +6,7 @@
 - Founder, Director & CTO: Santosh Padhi (https://zepfusion.com/about-santosh-padhi.html)
 - Contact: support@zepfusion.com
 - Location: Kolkata, West Bengal, India
-- Incorporated: 4 April 2025
+- Incorporated: 7 April 2025
 
 ## Products
 - [Zepfusion ERP (built on ERPNext)](https://zepfusion.com/erp.html): ERPNext implementation, customization, GST setup, and Tally migration in India.
