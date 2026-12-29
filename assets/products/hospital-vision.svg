@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="hv-t hv-d">
+  <title id="hv-t">Hospital visitor and access management prototype</title>
+  <desc id="hv-d">Illustration: a QR visitor pass, entry and exit rule checks, and occupancy by hospital area.</desc>
+  <defs>
+    <linearGradient id="hv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141920"/>
+      <stop offset="1" stop-color="#22202c"/>
+    </linearGradient>
+    <radialGradient id="hv-glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#44ABB6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#44ABB6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hv-glow2" cx="0.1" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#E05062" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#E05062" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#hv-bg)"/>
+  <rect width="1200" height="900" fill="url(#hv-glow)"/>
+  <rect width="1200" height="900" fill="url(#hv-glow2)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2">
+    <circle cx="1120" cy="820" r="120"/>
+    <circle cx="1120" cy="820" r="210"/>
+  </g>
+  <text x="80" y="110" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#44ABB6">HOSPITAL VISITOR &amp; ACCESS  ·  PROTOTYPE</text>
+  <rect x="90" y="190" width="380" height="600" rx="28" fill="#232b3a" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+  <text x="130" y="260" font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="600" fill="#F0F2F7" fill-opacity="1" text-anchor="start">Visitor pass</text>
+  <rect x="176" y="306" width="204" height="204" rx="14" fill="#F0F2F7"/>
+  <rect x="190" y="320" width="16" height="16" fill="#141920"/>
+  <rect x="206" y="320" width="16" height="16" fill="#141920"/>
+  <rect x="222" y="320" width="16" height="16" fill="#141920"/>
+  <rect x="238" y="320" width="16" height="16" fill="#141920"/>
+  <rect x="254" y="320" width="16" height="16" fill="#141920"/>
+  <rect x="270" y="320" width="16" height="16" fill="#141920"/>
+  <rect x="286" y="320" width="16" height="16" fill="#141920"/>
+  <rect x="318" y="320" width="16" height="16" fill="#141920"/>
+  <rect x="350" y="320" width="16" height="16" fill="#141920"/>
+  <rect x="190" y="336" width="16" height="16" fill="#141920"/>
+  <rect x="270" y="336" width="16" height="16" fill="#141920"/>
+  <rect x="318" y="336" width="16" height="16" fill="#141920"/>
+  <rect x="334" y="336" width="16" height="16" fill="#141920"/>
+  <rect x="190" y="352" width="16" height="16" fill="#141920"/>
+  <rect x="222" y="352" width="16" height="16" fill="#141920"/>
+  <rect x="238" y="352" width="16" height="16" fill="#141920"/>
+  <rect x="270" y="352" width="16" height="16" fill="#141920"/>
+  <rect x="286" y="352" width="16" height="16" fill="#141920"/>
+  <rect x="302" y="352" width="16" height="16" fill="#141920"/>
+  <rect x="334" y="352" width="16" height="16" fill="#141920"/>
+  <rect x="350" y="352" width="16" height="16" fill="#141920"/>
+  <rect x="190" y="368" width="16" height="16" fill="#141920"/>
+  <rect x="222" y="368" width="16" height="16" fill="#141920"/>
+  <rect x="238" y="368" width="16" height="16" fill="#141920"/>
+  <rect x="270" y="368" width="16" height="16" fill="#141920"/>
+  <rect x="318" y="368" width="16" height="16" fill="#141920"/>
+  <rect x="350" y="368" width="16" height="16" fill="#141920"/>
+  <rect x="190" y="384" width="16" height="16" fill="#141920"/>
+  <rect x="270" y="384" width="16" height="16" fill="#141920"/>
+  <rect x="302" y="384" width="16" height="16" fill="#141920"/>
+  <rect x="318" y="384" width="16" height="16" fill="#141920"/>
+  <rect x="334" y="384" width="16" height="16" fill="#141920"/>
+  <rect x="190" y="400" width="16" height="16" fill="#141920"/>
+  <rect x="206" y="400" width="16" height="16" fill="#141920"/>
+  <rect x="222" y="400" width="16" height="16" fill="#141920"/>
+  <rect x="238" y="400" width="16" height="16" fill="#141920"/>
+  <rect x="254" y="400" width="16" height="16" fill="#141920"/>
+  <rect x="270" y="400" width="16" height="16" fill="#141920"/>
+  <rect x="286" y="400" width="16" height="16" fill="#141920"/>
+  <rect x="318" y="400" width="16" height="16" fill="#141920"/>
+  <rect x="350" y="400" width="16" height="16" fill="#141920"/>
+  <rect x="318" y="416" width="16" height="16" fill="#141920"/>
+  <rect x="334" y="416" width="16" height="16" fill="#141920"/>
+  <rect x="190" y="432" width="16" height="16" fill="#141920"/>
+  <rect x="206" y="432" width="16" height="16" fill="#141920"/>
+  <rect x="238" y="432" width="16" height="16" fill="#141920"/>
+  <rect x="270" y="432" width="16" height="16" fill="#141920"/>
+  <rect x="286" y="432" width="16" height="16" fill="#141920"/>
+  <rect x="302" y="432" width="16" height="16" fill="#141920"/>
+  <rect x="334" y="432" width="16" height="16" fill="#141920"/>
+  <rect x="350" y="432" width="16" height="16" fill="#141920"/>
+  <rect x="190" y="448" width="16" height="16" fill="#141920"/>
+  <rect x="222" y="448" width="16" height="16" fill="#141920"/>
+  <rect x="238" y="448" width="16" height="16" fill="#141920"/>
+  <rect x="286" y="448" width="16" height="16" fill="#141920"/>
+  <rect x="350" y="448" width="16" height="16" fill="#141920"/>
+  <rect x="190" y="464" width="16" height="16" fill="#141920"/>
+  <rect x="238" y="464" width="16" height="16" fill="#141920"/>
+  <rect x="270" y="464" width="16" height="16" fill="#141920"/>
+  <rect x="302" y="464" width="16" height="16" fill="#141920"/>
+  <rect x="318" y="464" width="16" height="16" fill="#141920"/>
+  <rect x="350" y="464" width="16" height="16" fill="#141920"/>
+  <rect x="190" y="480" width="16" height="16" fill="#141920"/>
+  <rect x="206" y="480" width="16" height="16" fill="#141920"/>
+  <rect x="222" y="480" width="16" height="16" fill="#141920"/>
+  <rect x="238" y="480" width="16" height="16" fill="#141920"/>
+  <rect x="254" y="480" width="16" height="16" fill="#141920"/>
+  <rect x="270" y="480" width="16" height="16" fill="#141920"/>
+  <rect x="302" y="480" width="16" height="16" fill="#141920"/>
+  <rect x="334" y="480" width="16" height="16" fill="#141920"/>
+  <rect x="350" y="480" width="16" height="16" fill="#141920"/>
+  <rect x="150" y="560" width="260" height="44" rx="22.0" fill="#44ABB6"/>
+  <text x="280.0" y="589.92" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#141920" fill-opacity="1" text-anchor="middle">Valid for one visit</text>
+  <rect x="140" y="650" width="280" height="14" rx="7.0" fill="#F0F2F7" fill-opacity="0.45"/>
+  <rect x="140" y="690" width="200" height="14" rx="7.0" fill="#F0F2F7" fill-opacity="0.28"/>
+  <rect x="140" y="730" width="240" height="14" rx="7.0" fill="#F0F2F7" fill-opacity="0.28"/>
+  <rect x="560" y="190" width="550" height="280" rx="28" fill="#232b3a" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+  <text x="600" y="255" font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="600" fill="#F0F2F7" fill-opacity="1" text-anchor="start">Entry and exit rules</text>
+  <g transform="translate(630 320) scale(0.9)"><circle r="20" fill="#44ABB6"/><path d="M-9 0 l6 6 l12 -13" fill="none" stroke="#141920" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="670" y="330" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="500" fill="#F0F2F7" fill-opacity="0.85" text-anchor="start">Entry recorded</text>
+  <circle cx="630" cy="400" r="18" fill="#E05062"/>
+  <text x="630" y="409" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff" fill-opacity="1" text-anchor="middle">×</text>
+  <text x="670" y="410" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="500" fill="#F0F2F7" fill-opacity="0.85" text-anchor="start">Reused pass stopped</text>
+  <rect x="560" y="510" width="550" height="280" rx="28" fill="#232b3a" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+  <text x="600" y="575" font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="600" fill="#F0F2F7" fill-opacity="1" text-anchor="start">Occupancy by area</text>
+  <text x="600" y="626" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="500" fill="#F0F2F7" fill-opacity="0.7" text-anchor="start">OPD</text>
+  <rect x="680" y="610" width="380" height="20" rx="10" fill="#F0F2F7" fill-opacity="0.08"/>
+  <rect x="680" y="610" width="300" height="20" rx="10" fill="#44ABB6" fill-opacity="0.85"/>
+  <text x="600" y="668" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="500" fill="#F0F2F7" fill-opacity="0.7" text-anchor="start">Wards</text>
+  <rect x="680" y="652" width="380" height="20" rx="10" fill="#F0F2F7" fill-opacity="0.08"/>
+  <rect x="680" y="652" width="220" height="20" rx="10" fill="#44ABB6" fill-opacity="0.85"/>
+  <text x="600" y="710" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="500" fill="#F0F2F7" fill-opacity="0.7" text-anchor="start">ICU</text>
+  <rect x="680" y="694" width="380" height="20" rx="10" fill="#F0F2F7" fill-opacity="0.08"/>
+  <rect x="680" y="694" width="120" height="20" rx="10" fill="#44ABB6" fill-opacity="0.85"/>
+  <text x="600" y="752" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="500" fill="#F0F2F7" fill-opacity="0.7" text-anchor="start">Lobby</text>
+  <rect x="680" y="736" width="380" height="20" rx="10" fill="#F0F2F7" fill-opacity="0.08"/>
+  <rect x="680" y="736" width="260" height="20" rx="10" fill="#44ABB6" fill-opacity="0.85"/>
+  <circle cx="1110" cy="80" r="16" fill="#E05062"/>
+</svg>

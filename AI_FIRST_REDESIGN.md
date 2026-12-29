@@ -101,3 +101,50 @@
 5. Replace unsupported generic metrics with measured case-study outcomes.
 6. Add security, model governance, data residency, and human-approval detail.
 7. Run accessibility, Lighthouse, responsive, metadata, and form regression checks before release.
+
+
+## AI readiness offering — October 2026
+
+- Branch `site/ai-readiness` starts from `site/three-pillars`.
+- The homepage introduces suitability, readiness, and a practical roadmap before the agent catalogue.
+- `ai-readiness.html` explains the nine dimensions, evidence-backed decisions, deployment gates, engagement options, and an explicitly illustrative report.
+- Primary assessment links use `index.html?enquiry=ai-readiness#contact`. A small progressive enhancement preselects the assessment enquiry without changing the existing submission integration.
+- Expert-led discovery is the current enquiry path; self-service discovery is marked in development. Evidence/provenance is marked prototyping and inter-agent payments planned. These labels describe product direction, not verified runtime implementation.
+- Shared navigation links the assessment across public pages; the sitemap includes its canonical URL. The enterprise automation page links back to readiness.
+- Existing theme, contact, legal content, and deployment mechanisms are retained. No backend assessment, payment processing, or blockchain integration is introduced by these marketing changes.
+- Local automated verification covers introduced links and anchors, duplicate IDs, metadata, nine dimensions, JavaScript syntax, and enquiry selection. Browser visual verification remains outstanding because the preview browser could not reach localhost and rejected file URLs.
+
+
+### Homepage narrative alignment
+
+Replaced the generic technology-services catalogue with readiness, agent execution, human oversight, evidence provenance (prototyping), inter-agent payments (planned), and outcome measurement. The delivery journey is now Assess → Prepare → Pilot & verify → Deploy & improve. Company positioning, mission, vision, goal, and closing enquiry copy follow the agentic AI + blockchain direction. Existing layout and anchor IDs are preserved.
+
+
+### Open public network positioning
+
+The blockchain offering now describes the planned open network connecting verifiable evidence and digital assets with agent discovery, agreements, and authorized transactions across applications. Homepage hero/pillar, company story, innovation cards, readiness roadmap, blockchain hub, and Veda example use this direction. Customer-facing copy omits the implementation client and third-party endorsements. Evidence is labelled prototyping; network commerce and payments remain planned. The existing `real-world-assets.html` URL remains the blockchain hub; `#open-network` explains participation and governance. No network deployment, asset issuance, or payment capability is added by this content update.
+
+
+### Rare Earth fusion showcase and LACChain reference
+
+- Added `rare-earth.html` as a standalone concept showcase alongside the Veda Series, labelled Seeking pilot partners.
+- The page distinguishes LACChain's historical network model from Zepfusion's proposed adaptation, with a direct source link and no partnership claim.
+- Includes a six-stage buyer/supplier/laboratory workflow, illustrative batch passport, participant roles, eastern India discovery context with source links, and a phased pilot plan.
+- Homepage showcase cards and shared navigation link both domains. The blockchain hub explains shared participation and operations; Veda links to the new showcase.
+- Pilot CTA uses `index.html?enquiry=rare-earth-pilot#contact`, preselecting a dedicated enquiry type and prompt. No submission endpoint or backend capability changes.
+- Added canonical/social metadata, WebPage structured data, sitemap route, responsive workflow layout, and an earlier menu breakpoint for the expanded navigation.
+
+
+### Public copy cleanup — October 23, 2026
+
+Removed LACChain/LACNet names, attribution, case-study links, and related social metadata references from public HTML. Shared-network principles are now expressed as Zepfusion's proposed approach. LACChain remains an internal design reference in this document's history, not a public dependency or affiliation. Rare Earth retains its workflow, pilot enquiry, and development-stage labels.
+
+
+### Technology footer links
+
+Replaced the legacy technology list that routed every item to the homepage platform section. All shared Technology footers now link directly to AI Readiness, AI Agents, Public Blockchain, Verifiable Assets, Rare Earth & Magnets, and Veda Series using relative page paths with verified anchors. This supports local previews and the published site without changing other footer sections.
+
+
+### Company footer navigation
+
+Standardized About Us, Our Approach, and Contact footer links to explicit relative homepage URLs. Verified all Company footer destinations, including legal, privacy, data deletion, pricing, refund, and cancellation pages.
