@@ -42,3 +42,10 @@
 - [Offline AI Camera Pilot Guide](https://zepfusion.com/ai-camera-pilot-guide.html)
 - [AI News Briefing Pipeline](https://zepfusion.com/ai-news-briefing-pipeline.html)
 - [Blockchain Document Verification](https://zepfusion.com/blockchain-document-verification.html)
+
+## Services & Regional Pages
+- [ERPNext Implementation Partner in Kolkata](https://zepfusion.com/erpnext-implementation-kolkata.html): Local ERPNext implementation, consulting, GST setup, Tally migration, SAP integration, and AWS India, client-cloud or on-premises hosting.
+- [AI Agent Development Company in Kolkata](https://zepfusion.com/ai-agent-development-kolkata.html): Custom AI agents, LLM workflows and business automation with human approval for invoices, vendor onboarding, documents and finance reconciliation.
+- [Tally to ERPNext Migration](https://zepfusion.com/tally-to-erpnext-migration.html): Structured migration of masters, opening balances, open invoices and GST data from Tally to ERPNext with trial-import reconciliation.
+- [RAG Chatbot Development](https://zepfusion.com/rag-chatbot-development.html): Grounded AI chatbots on company documents with inline citations, document-level permissions, private hosting and evaluation.
+- [Crypto Wallet Development in Kolkata](https://zepfusion.com/crypto-wallet-development.html): Non-custodial Flutter mobile crypto wallets for Android and iOS with multi-chain support, hardware-backed key security and smart-contract integration.
