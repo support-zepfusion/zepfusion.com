@@ -22,7 +22,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CSS_TAG = '<link rel="stylesheet" href="./styles/megamenu.css?v=1" />'
+CSS_TAG = '<link rel="stylesheet" href="./styles/megamenu.css?v=2" />'
 JS_TAG = '<script src="./scripts/megamenu.js?v=1" defer></script>'
 WA = "https://wa.me/918981031212"
 CAL = "https://calendly.com/zepfusion/30min"
@@ -340,7 +340,7 @@ def build_nav(brand, page):
 
 # ---------------------------------------------------------------- footer
 FL = 'style="color:var(--text-muted);font-size:0.82rem;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color=\'var(--text-primary)\'" onmouseout="this.style.color=\'var(--text-muted)\'"'
-FH = 'style="font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--teal);margin-bottom:16px;"'
+FH = 'style="font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--teal-text);margin-bottom:16px;"'
 
 
 def footer_col(title, links):
@@ -443,7 +443,7 @@ def process(path, check=False, brand_fallback=None):
     s = OLD_HAM_RE.sub("", s)
 
     if "styles/megamenu.css" not in s:
-        m = re.search(r'<link[^>]+href="\./zf-styles\.css[^"]*"[^>]*>', s)
+        m = re.search(r'<link[^>]+href="(?:\./|/)zf-styles(?:\.min)?\.css[^"]*"[^>]*>', s)
         if not m:
             raise SystemExit(f"{page}: zf-styles.css link not found")
         s = s[:m.end()] + "\n  " + CSS_TAG + s[m.end():]
